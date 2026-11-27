@@ -1,1 +1,0 @@
-UABEAvalonia erabili fitxategia editatzeko
