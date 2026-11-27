@@ -2570,7 +2570,7 @@ msgstr "@niko Laukiak?"
 
 #: Maps/Green/Village/House 4 - squares/fisherman npc:1:25:text
 msgid "Squares, man.\\nThey're bad news."
-msgstr "Laukiak, lagun.\\nOso txarrak."
+msgstr "Laukiak, txo.\\nOso txarrak."
 
 #: Maps/POSTGAME RED GROUND/ground 1/fish house/Map events:1:1:text Maps/Red ground/ground 1/fish house/Map events:1:1:text
 msgid "@niko_speak It's a big fishtank!"
@@ -5850,7 +5850,7 @@ msgstr "@niko ... bai?"
 
 #: Maps/POSTGAME RED GROUND/ground 1/Library entrance/Lobby/npc_george2:6:5:text
 msgid "@george6_smile The Author wrote a book on how he was made!\\>\\n\\@george6_shrug It's one of his best works, bruh."
-msgstr "@george6_smile Egileak bere sorrerari buruz liburu bat idatzi zuen!\\>\\n\\@george6_shrug Berak egindako lan hoberenetarikoa da, lagun."
+msgstr "@george6_smile Egileak bere sorrerari buruz liburu bat idatzi zuen!\\>\\n\\@george6_shrug Berak egindako lan hoberenetarikoa da, txo."
 
 #: Maps/POSTGAME RED GROUND/ground 1/Library entrance/Lobby/npc_george2:6:6:text
 msgid "@george6 You just gotta love that guy's attention to detail...  all the little parts that just came together..."
@@ -5858,7 +5858,7 @@ msgstr "@george6 Benetan miresgarria da zehaztasunei ematen dion arreta... Elkar
 
 #: Maps/POSTGAME RED GROUND/ground 1/Library entrance/Lobby/npc_george2:6:7:text
 msgid "@george6_point ...was the freshest book I've ever edited, man!"
-msgstr "@george6_point ... Inoiz editatu dudan libururik hoberena, lagun!"
+msgstr "@george6_point ... Inoiz editatu dudan libururik hoberena, txo!"
 
 #: Maps/POSTGAME RED GROUND/ground 1/Library entrance/Lobby/kip:1:1:text
 msgid "@kip_pout Please be careful out there..."
@@ -6738,7 +6738,7 @@ msgstr "@george5_hmm Laztana, badakizu ezin dizugula zure kabuz arriskura joaten
 
 #: Maps/POSTGAME RED GROUND/ground 1/Library entrance/Lobby/kip:1:271:text
 msgid "@george6 Bruh...\\>\\n\\@george6_point You know we ain't gonna let you walk into the fire like that!"
-msgstr "@george6 Lagun... \\>\\n\\@george6_point Badakizu ez dizugula suan ibiltzen utziko!"
+msgstr "@george6 Txo... \\>\\n\\@george6_point Badakizu ez dizugula suan ibiltzen utziko!"
 
 #: Maps/POSTGAME RED GROUND/ground 1/Library entrance/Lobby/kip:1:272:text
 msgid "@george6_shrug Fire... squares..."
@@ -6802,7 +6802,7 @@ msgstr "@george5 Eguzkia itzultzen baduzu ere, ez dut uste laukiena konponduko d
 
 #: Maps/POSTGAME RED GROUND/ground 1/Library entrance/Lobby/kip:1:318:text
 msgid "@george6_shrug  ...sun ain't gonna make the squares go away, dude."
-msgstr "@george6_shrug ... eguzkiak ez ditu laukiak desagerraraziko, lagun."
+msgstr "@george6_shrug ... eguzkiak ez ditu laukiak desagerraraziko, txo."
 
 #: Maps/POSTGAME RED GROUND/ground 1/Library entrance/Lobby/kip:1:332:text
 msgid "@kip_sigh Sadly..."
@@ -6862,7 +6862,7 @@ msgstr "@george6 Eta... guztietatik mesiari zerbait geratuko balitzaio..."
 
 #: Maps/POSTGAME RED GROUND/ground 1/Library entrance/Lobby/kip:1:362:text
 msgid "@george6_shrug That's like...\\.\\.the exact opposite of radical, dude...."
-msgstr "@george6_shrug Hori... \\.\\.erradikalaren kontrakoa izango zen, lagun..."
+msgstr "@george6_shrug Hori... \\.\\.erradikalaren kontrakoa da hori, txo..."
 
 #: Maps/POSTGAME RED GROUND/ground 1/Library entrance/Lobby/kip:1:375:text
 msgid "@kip_sigh Sigh..."
@@ -7514,15 +7514,15 @@ msgstr "@rue ... Rue naiz."
 
 #: Maps/Red ground/backalley/rue/EV012:1:43:text
 msgid "@rue_sad You will probably not remember my name in a while.\\.\\.\\n\\@rue_smile ...But I would still like to know yours."
-msgstr "@rue_sad Seguramente no recuerdes mi nombre dentro de un rato.\\.\\.\\n\\@rue_smile ... Pero me gustaría saber el tuyo."
+msgstr "@rue_sad Ziurrenik nire izena ez gogoratzea.\\.\\.\\n\\@rue_smile ... Baina zurea ezagutzea gustatuko litzaidake."
 
 #: Maps/Red ground/backalley/rue/EV012:1:44:text
 msgid "@niko I'm... \\.\\.not sure what you're talking about."
-msgstr "@niko No... \\.\\.entiendo de qué estás hablando."
+msgstr "@niko Ez... \\.\\.dut ulertzen zertaz ari zaren."
 
 #: Maps/Red ground/backalley/rue/EV012:1:45:text
 msgid "@niko_speak But my name is Niko!"
-msgstr "@niko_speak ¡Pero yo me llamo Niko!"
+msgstr "@niko_speak Baina nire izena Niko da!"
 
 #: Maps/Red ground/backalley/rue/EV012:1:46:text
 msgid "@rue ...Niko."
@@ -7530,55 +7530,55 @@ msgstr "@rue ... Niko."
 
 #: Maps/Red ground/backalley/rue/EV012:1:47:text
 msgid "@rue_smile I shall remember that!"
-msgstr "@rue_smile ¡Lo recordaré!"
+msgstr "@rue_smile Gogoratuko dut!"
 
 #: Maps/Red ground/backalley/rue/EV012:1:56:text
 msgid "@rue_smile I'm glad you do not mind coming back."
-msgstr "@rue_smile Me alegro de que no te importe volver."
+msgstr "@rue_smile Pozten nau zu hona etortzen ikustea."
 
 #: Maps/Red ground/backalley/rue/EV012:1:59:text
 msgid "@rue_talk To be perfectly honest..."
-msgstr "@rue_talk A decir verdad..."
+msgstr "@rue_talk Guztiz egia esanda..."
 
 #: Maps/Red ground/backalley/rue/EV012:1:60:text
 msgid "@rue_sad It may be this way for a while, actually."
-msgstr "@rue_sad En realidad, puede que siga así un tiempo."
+msgstr "@rue_sad Horrela izaten jarraitzea izan liteke."
 
 #: Maps/Red ground/backalley/rue/EV012:1:62:text
 msgid "@rue ...But in time, that will change."
-msgstr "@rue ... Pero acabará por cambiar."
+msgstr "@rue ... Baina noizbait, aldatuko da."
 
 #: Maps/Red ground/backalley/rue/EV012:1:63:text
 msgid "@niko2 The... sun?"
-msgstr "@niko2 ¿El... sol?"
+msgstr "@niko2 ... eguzkia?"
 
 #: Maps/Red ground/backalley/rue/EV012:1:64:text
 msgid "@rue_smile \\p can see this, right?"
-msgstr "@rue_smile \\p puede verlo, ¿verdad?"
+msgstr "@rue_smile \\p (e)k ikusi dezake hau, ezta?"
 
 #: Maps/Red ground/backalley/rue/EV012:1:66:text
 msgid "@rue_smile Then \\p will understand."
-msgstr "@rue_smile Entonces, \\p lo entenderá."
+msgstr "@rue_smile Orduan, \\p (e)k ulertuko du."
 
 #: Maps/Red ground/backalley/rue/EV012:1:72:text
 msgid "@rue_smile Oh, you're here!"
-msgstr "@rue_smile ¡Ah, estás aquí!"
+msgstr "@rue_smile Oh, hemen zaude!"
 
 #: Maps/Red ground/backalley/rue/EV012:1:73:text
 msgid "@rue I was starting to miss you..."
-msgstr "@rue Estaba empezando a echarte de menos..."
+msgstr "@rue Zu falatan botatzen hasten asi nintzen..."
 
 #: Maps/Red ground/backalley/rue/EV012:1:74:text
 msgid "@rue_smile ...Guess I got used to your company, after all."
-msgstr "@rue_smile ... Creo que, al final, me he acostumbrado a tu compañía."
+msgstr "@rue_smile ... Azkenean, zu gertu izatera ohitu naizela uste dut."
 
 #: Maps/Red ground/backalley/rue/EV012:1:75:text
 msgid "@niko2 ...pardon?"
-msgstr "@niko2 ... ¿cómo?"
+msgstr "@niko2 ... barkatu?"
 
 #: Maps/Red ground/backalley/rue/EV012:1:76:text
 msgid "@rue Do not worry. Carry on."
-msgstr "@rue No te preocupes. Continúa."
+msgstr "@rue Ez kezkatu. Jarraitu."
 
 #: Maps/Start/Bathroom/plant:1:1:text
 msgid "@ed [A \\c[7]withered plant\\c[0] sits here, stiff and dry.]"
@@ -7606,91 +7606,91 @@ msgstr "@ed [Bainuontza ez doa.]"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/blocks npc:1:1:text Maps/Green/Ruins In/Birdhall/blocks npc:1:1:text
 msgid "@niko The pathway is blocked...."
-msgstr "@niko El camino está bloqueado..."
+msgstr "@niko Bidea blokeatuta dago..."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/blocks npc:1:2:text Maps/Green/Ruins In/Birdhall/blocks npc:1:2:text
 msgid "@niko_speak ...by blocks!"
-msgstr "@niko_speak ¡... por bloques!"
+msgstr "@niko_speak ¡... blokez!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/blocks npc:1:5:text
 msgid "@niko_what2 Waaaait a minute.\\>\\n\\@niko_eyeclosed I remember something about this..."
-msgstr "@niko_what2 Eeeespera un momento.\\>\\n\\@niko_eyeclosed Me acuerdo de algo que tiene que ver con esto..."
+msgstr "@niko_what2 Itxooooin une bat.\\>\\n\\@niko_eyeclosed Zerbait gogoratzen hasi naiz..."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/blocks npc:1:22:text
 msgid "@niko_83c Never knew it'd be so easy!"
-msgstr "@niko_83c ¡Jamás pensé que sería tan fácil!"
+msgstr "@niko_83c Es nuen espero hain erraza izatea!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/blocks npc:1:24:text
 msgid "@niko_what ...\\>(ow my foot ow)"
-msgstr "@niko_what ...\\>(ay, mi pie, ay)"
+msgstr "@niko_what ...\\>(au, nire oina, au)"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/glitch left:1:1:text
 msgid "@niko3 The squares are blocking the doorway..."
-msgstr "@niko3 Los cuadrados están bloqueando la entrada..."
+msgstr "@niko3 Laukiak irteera oztopatzen ari dira..."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:3:text
 msgid "@alula_pout Oh...\\>\\nThe door..."
-msgstr "@alula_pout Oh...\\>\\nLa puerta..."
+msgstr "@alula_pout Oh...\\>\\nAtea..."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:4:text
 msgid "@calamus_sad I knew we'd lose our home eventually, but...\\>\\nI wasn't expecting it to happen so soon..."
-msgstr "@calamus_sad Sabía que acabaríamos perdiendo nuestro hogar...\\>\\nAunque no sabía que ocurriría tan pronto..."
+msgstr "@calamus_sad Banekien gure etxea galduko genuela noizbait, baina...\\>\\nEz nuen espero hain azkar izatea..."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:6:text
 msgid "@niko_shock Oh jeez! \\>\\n\\@niko3 Are you guys okay?"
-msgstr "@niko_shock ¡Cáspita! \\>\\n\\@niko3 ¿Estáis bien?"
+msgstr "@niko_shock Ai ama! \\>\\n\\@niko3 Ondo al zaudete?"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:17:text
 msgid "@calamus_shame Oh my stars!\\>\\nYou're... the savior!"
-msgstr "@calamus_shame ¡Oh, cielos!\\>\\nEres... ¡el salvador!"
+msgstr "@calamus_shame Oh, begira!\\>\\nEres... salbatzailea!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:18:text
 msgid "@alula_gasp !!!"
-msgstr "@alula_gasp ¡¡!!"
+msgstr "@alula_gasp !!!!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:19:text
 msgid "@calamus Um....\\.\\.uh...."
-msgstr "@calamus Um... \\.\\.Er..."
+msgstr "@calamus Um... \\.\\.eh..."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:20:text
 msgid "@calamus_shame It's an honor to meet you!"
-msgstr "@calamus_shame ¡Es un honor conocerte!"
+msgstr "@calamus_shame Ohorea da zu ezagutzea!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:21:text
 msgid "@alula_gasp Yes!"
-msgstr "@alula_gasp ¡Sí!"
+msgstr "@alula_gasp Bai!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:22:text
 msgid "@calamus_heh I'd invite you inside, but as you can see, our home is..."
-msgstr "@calamus_heh Te invitaría a entrar, pero como puedes ver, nuestra casa..."
+msgstr "@calamus_heh Sartzera gonbidatuko nizuke, baina ikusi dezakezun moduan, gure etxea..."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:23:text
 msgid "@alula_gasp It's got squares in it!"
-msgstr "@alula_gasp ¡Tiene cuadrados!"
+msgstr "@alula_gasp Laukiak ditu!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:24:text
 msgid "@calamus_sad Yes, Alula, thank you."
-msgstr "@calamus_sad Sí, Alula, gracias."
+msgstr "@calamus_sad Bai, Alula, eskerrik asko."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:25:text
 msgid "@niko3 It's... \\.\\.getting everywhere now... isn't it?"
-msgstr "@niko3 Están... \\.\\.por todas partes... ¿No?"
+msgstr "@niko3 Leku... \\.\\.guztietan agertzen ari dira... ezta?"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:26:text
 msgid "@calamus Hm?"
-msgstr "@calamus ¿Mm?"
+msgstr "@calamus Mm?"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:27:text
 msgid "@niko3 The squares... there are way more than before!"
-msgstr "@niko3 Los cuadrados... ¡hay muchos más que antes!"
+msgstr "@niko3 Laukiak... lehen baino askoz gehiago daude!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:28:text
 msgid "@niko_speak Even the gate to the Refuge is destroyed now. \\>\\n\\@niko3 That didn't happen last time!"
-msgstr "@niko_speak Incluso la puerta al Refugio está destruida ahora. \\>\\n\\@niko3 ¡Eso no pasó la última vez!"
+msgstr "@niko_speak Babeslekuaren ataria ere suntsituta dago orain. \\>\\n\\@niko3 Hori ez zen gertatu lehen!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:29:text
 msgid "@calamus_speak ...last time?"
-msgstr "@calamus_speak ... ¿La última vez?"
+msgstr "@calamus_speak ... gertatu lehen?"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:31:text
 msgid "@calamus ....."
@@ -7698,15 +7698,15 @@ msgstr "@calamus ..."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:32:text
 msgid "@niko5 Uhh...\\>\\@niko6 nothing!"
-msgstr "@niko5 Uh... \\>\\@niko6 ¡Nada!"
+msgstr "@niko5 Ehh... \\>\\@niko6 Ezer!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:33:text
 msgid "@niko_what2 (almost let that slip, \\p...)"
-msgstr "@niko_what2 (Casi se me escapa, \\p...)"
+msgstr "@niko_what2 (Uff ia ia, \\p...)"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:34:text
 msgid "@niko Guess I should introduce myself again...\\>\\n\\@niko_speak My name is Niko!"
-msgstr "@niko Supongo que debería volver a presentarme...\\>\\n\\@niko_speak ¡Me llamo Niko!"
+msgstr "@niko Nire burua berriro aurkeztu beharko nukela uste dut...\\>\\n\\@niko_speak Nire izena Niko da!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:35:text
 msgid "@calamus_speak Ni...\\.\\.ko..."
@@ -7714,35 +7714,35 @@ msgstr "@calamus_speak Ni...\\.\\.ko..."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:36:text Maps/Green/Forest/calamus npc 2:2:31:text
 msgid "@calamus_shame Oh gosh! Would it not be rude to call you by name?"
-msgstr "@calamus_shame ¡Ah! ¿No es de mala educación llamarte por tu nombre?"
+msgstr "@calamus_shame Oh! Ez al da heziera txarrekoa zure izenez deitzea?"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:37:text
 msgid "@niko_speak No worries, Calamus!"
-msgstr "@niko_speak ¡No pasa nada, Calamus!"
+msgstr "@niko_speak Ez kezkatu, Calamus!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:38:text
 msgid "@calamus_shame HOW DID YOU KNOW MY NAME!?"
-msgstr "@calamus_shame ¡¿CÓMO SABÍAS MI NOMBRE?!"
+msgstr "@calamus_shame NOLA DAKIZU NIRE IZENA?!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:39:text
 msgid "@niko2 I... \\.\\.um... \\.\\.\\@niko_what uh..."
-msgstr "@niko2 Yo... \\.\\.Um... \\.\\.\\@niko_what Er..."
+msgstr "@niko2 Ni... \\.\\.mm... \\.\\.\\@niko_what eh..."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:40:text
 msgid "@niko_what2 (not again!)"
-msgstr "@niko_what2 (¡Otra vez!)"
+msgstr "@niko_what2 (Berriro ere!)"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:41:text
 msgid "@alula_speak The messiah just knows these things, Calamus!"
-msgstr "@alula_speak ¡El mesías sabe estas cosas, Calamus!"
+msgstr "@alula_speak Mesiak gauza hauek dakizki, Calamus!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:42:text
 msgid "@alula Riiiight?"
-msgstr "@alula ¿A que síiii?"
+msgstr "@alula Eztaaaa?"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:43:text
 msgid "@niko_speak Y-yes! Of course!"
-msgstr "@niko_speak ¡S... Sí, claro!"
+msgstr "@niko_speak B... Bai! Noski!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:44:text
 msgid "@niko_eyeclosed (phew)"
@@ -7750,31 +7750,31 @@ msgstr "@niko_eyeclosed (Uf)"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:45:text
 msgid "@calamus Ah... you were saying... about the gate?"
-msgstr "@calamus Ah... ¿Qué decías... de la puerta?"
+msgstr "@calamus Ah... zer zenion... aterari buruz?"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:46:text
 msgid "@niko_speak Oh, right!"
-msgstr "@niko_speak ¡Ah, cierto!"
+msgstr "@niko_speak Ah, bai!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:47:text
 msgid "@niko_eyeclosed Looks like I can't get in the city through the old gate anymore..."
-msgstr "@niko_eyeclosed Parece que ya no puedo entrar a la ciudad por la antigua puerta..."
+msgstr "@niko_eyeclosed Dirudienez, ezin naiz hirira sartu atari nagusitik gehigao..."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:48:text
 msgid "@niko_speak Do... either of you know another way to get in?"
-msgstr "@niko_speak ¿Conocéis... alguna otra manera de entrar?"
+msgstr "@niko_speak Ba... ba al dakizue sartzeko beste sarreraren bat?"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:49:text
 msgid "@niko I remember... \\.\\.\\@niko_speak I mean, I HEARD that there's some sort of hidden passage around here somewhere!"
-msgstr "@niko Recuerdo... \\.\\.\\@niko_speak ¡Quiero decir, HE OÍDO que hay una especie de pasadizo secreto por aquí cerca!"
+msgstr "@niko Gogoratzen dut... \\.\\.\\@niko_speak Ehhh, ENTZUN dut hemendik gertu igarobide sekreturen moduko bat dagoela!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:50:text
 msgid "@calamus_speak Oh!\\>\\nThe passage to the burial grounds?"
-msgstr "@calamus_speak ¡Oh! \\>\\n¿El pasadizo hacia el cementerio?"
+msgstr "@calamus_speak Oh! \\>\\nHilerrirako igarobidea?"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:51:text
 msgid "@niko_speak That's the one!"
-msgstr "@niko_speak ¡Ese!"
+msgstr "@niko_speak Horiko hori!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:52:text
 msgid "@calamus Oh... but I'm not sure if that'll be of any use here..."
