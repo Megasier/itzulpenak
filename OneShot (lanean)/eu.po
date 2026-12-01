@@ -7778,95 +7778,95 @@ msgstr "@niko_speak Horiko hori!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:52:text
 msgid "@calamus Oh... but I'm not sure if that'll be of any use here..."
-msgstr "@calamus Oh... Pero no sé si nos servirá de algo..."
+msgstr "@calamus Oh... baina ez dut uste erabilgarria izango denik..."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:53:text
 msgid "@calamus_sad It's been flooded for a long time, and there's no boat..."
-msgstr "@calamus_sad Lleva mucho tiempo inundado, y no hay ninguna barca..."
+msgstr "@calamus_sad Aspalditik urperatuta dagoela, eta ez daukagu txaluparik..."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:54:text
 msgid "@calamus Not to mention, the burial grounds itself is pretty far from the city!"
-msgstr "@calamus ¡Por no decir lo lejos que queda el cementerio de la ciudad!"
+msgstr "@calamus Eta gainera, hilerria bera nahiko urrun dago hiritik!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:55:text
 msgid "@niko_speak That's ok! I would still like to see it!"
-msgstr "@niko_speak ¡No importa! ¡Me gustaría verlo!"
+msgstr "@niko_speak Ez zait axola! Gustatuko litzaidake ikustea!"
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:56:text
 msgid "@niko_eyeclosed It's the only lead we have..."
-msgstr "@niko_eyeclosed Es la única pista que tengo..."
+msgstr "@niko_eyeclosed Hori da daukagun aztarna bakarra..."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:57:text
 msgid "@calamus Alright, in that case..."
-msgstr "@calamus Muy bien, en ese caso..."
+msgstr "@calamus Ondo, kasu horretan..."
 
 #: Maps/POSTGAME green/Ruins In/Birdhall/alula:2:58:text
 msgid "@calamus_smile ...please follow us."
-msgstr "@calamus_smile ... Síguenos, por favor."
+msgstr "@calamus_smile ... jarrai iezaguzu, mesedez."
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:2:text
 msgid "[DO WHAT YOU MUST.]"
-msgstr "[HAZ LO QUE DEBAS.]"
+msgstr "[EGIN EGIN BEHAR DUZUNA.]"
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:6:text Maps/Green/Research Station/Power room/robot standing:1:7:text
 msgid "[THIS IS THE MAIN GENERATOR OF THE GLEN.]"
-msgstr "[ESTE ES EL GENERADOR PRINCIPAL DEL VALLE.]"
+msgstr "[HEMENGO HAU HARANAREN SORGAILU NAGUSIA DA.]"
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:8:text Maps/POSTGAME green/Research Station/EV010:1:1:text
 msgid "@niko Would you happen to know where I can find a battery for a flying machine?"
-msgstr "@niko ¿Por casualidad sabes dónde puedo encontrar una batería para una máquina voladora?"
+msgstr "@niko Ba al dakizu non aurkitu dezakedan makina hegalari batentzako bateria bat?"
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:9:text
 msgid "@niko2 It's... kind of an emergency."
-msgstr "@niko2 Es... una emergencia."
+msgstr "@niko2 ... larrialdi bat da."
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:10:text
 msgid "[I DO NOT KNOW WHAT A FLYING MACHINE IS.]"
-msgstr "[NO SÉ QUÉ ES UNA MÁQUINA VOLADORA.]"
+msgstr "[EZ DAKIT ZER DEN MAKINA HEGALARI BAT.]"
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:11:text
 msgid "[BUT ANY SORT OF LARGE MACHINERY WOULD REQUIRE A HIGH CAPACITY POWER CELL.]"
-msgstr "[PERO CUALQUIER TIPO DE MAQUINARIA REQUERIRÍA UNA FUENTE DE ALIMENTACIÓN DE GRAN CAPACIDAD.]"
+msgstr "[BAINA EDOZEIN MOTATAKO MAKINERIAK AHALMEN HANDIKO ENERGIA-ITURRI BAT BEHAR DU.]"
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:12:text
 msgid "[FOR EXAMPLE, THE GENERATOR IN THIS ROOM UTILIZES SUCH A DEVICE.]"
-msgstr "[POR EJEMPLO, EL GENERADOR DE ESTA SALA UTILIZA UN DISPOSITIVO SIMILAR.]"
+msgstr "[ADIBIDEZ, GELA HONETAN DAGOEN SORGAILUAK ANTZEKO GAILUA ERABILTZEN DU.]"
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:13:text
 msgid "@niko_eyeclosed Oh right... I almost forgot..."
-msgstr "@niko_eyeclosed Oh, cierto... Casi se me olvida..."
+msgstr "@niko_eyeclosed Oh, egia... Ia ahazten dut..."
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:14:text
 msgid "@niko We had to fix the battery for this thing in the Barrens, didn't we, \\p?"
-msgstr "@niko Teníamos que arreglar la batería de esa cosa de los Baldíos, ¿no, \\p?"
+msgstr "@niko Lurrutsetan zegoen gauza horretarako bateria konpondu genuen, ezta, \\p?"
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:16:text
 msgid "[IF THIS IS AN EMERGENCY FOR LIVING BEINGS...] \\>\\n[YOU CAN USE THE BATTERY FROM THE GENERATOR.]"
-msgstr "[SI SE TRATA DE UNA EMERGENCIA PARA SERES HUMANOS...]\\>\\n[PUEDES USAR LA BATERÍA DEL GENERADOR.]"
+msgstr "[GIZAKIENTZAKO LARRIALDI-EGOERA BATEAN BAGAUDE...]\\>\\n[SORGAILUKO BATERIA ERABILI DEZAKEZU.]"
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:18:text
 msgid "@niko2 Wait... \\.\\.but if we take the battery here..."
-msgstr "@niko2 Espera... \\.\\.Pero si nos llevamos la batería..."
+msgstr "@niko2 Itxaron... \\.\\.baina bateria hau hartzen badugu..."
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:19:text
 msgid "@niko3 ...all of you guys would lose power, wouldn't you?"
-msgstr "@niko3 ... todos vosotros perderíais energía, ¿no es así?"
+msgstr "@niko3 ... zuek guztiok energia galduko duzue, ezta?"
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:20:text
 msgid "@niko4 Maybe \\p and I should go find another one."
-msgstr "@niko4 Quizá \\p y yo deberíamos ir a buscar otra."
+msgstr "@niko4 Agian \\p eta biok beste baten bila joan beharko genuke."
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:21:text
 msgid "[NEGATIVE.]"
-msgstr "[NEGATIVO.]"
+msgstr "[NEGATIBO.]"
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:22:text
 msgid "[THIS IS THE ONLY BATTERY IN THE GLEN POWERFUL ENOUGH TO BE USED AS A STANDALONE UNIT.]"
-msgstr "[ESTA ES LA ÚNICA BATERÍA EN TODO EL VALLE LO BASTANTE POTENTE PARA USARSE COMO UNA UNIDAD INDEPENDIENTE.]"
+msgstr "[HARAN OSOAN DAGOEN UNITATE INDEPENDIENTE MODUAN ERABILI DAITEKEN BATERIA BAKARRA DA HEMENGO HAU.]"
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:23:text
 msgid "[IF IT IS A DIRE SITUATION, THEN DO WHAT YOU MUST.]"
-msgstr "[SI SE TRATA DE UNA SITUACIÓN EXTREMA, ENTONCES HAZ LO QUE DEBAS.]"
+msgstr "[MUTURREKO EGOERA BAT BADA, EGIN EGIN BEHAR DUZUNA.]"
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:1:24:text
 msgid "@niko4 Oh..."
@@ -7874,7 +7874,7 @@ msgstr "@niko4 Oh..."
 
 #: Maps/POSTGAME green/Research Station/Power room/robot standing:2:1:text
 msgid "@niko_eyeclosed ...we depowered it..."
-msgstr "@niko_eyeclosed ... La hemos desactivado..."
+msgstr "@niko_eyeclosed ... Itzali dugu..."
 
 #: Maps/POSTGAME green/Research Station/Power room/EV004:1:2:text
 msgid "@niko3 ...I guess we have no choice but to take this, \\p..."
