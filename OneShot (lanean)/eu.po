@@ -7878,7 +7878,7 @@ msgstr "@niko_eyeclosed ... Itzali dugu..."
 
 #: Maps/POSTGAME green/Research Station/Power room/EV004:1:2:text
 msgid "@niko3 ...I guess we have no choice but to take this, \\p..."
-msgstr "@niko3 ... Supongo que no tenemos más remedio que coger esto, \\p..."
+msgstr "@niko3 ... Hau hartzera behartuta gaudela dirudi, \\p..."
 
 #: Maps/POSTGAME green/Research Station/Power room/EV004:1:15:text
 msgid "@niko Looks like a generator..."
