@@ -7882,51 +7882,51 @@ msgstr "@niko3 ... Supongo que no tenemos más remedio que coger esto, \\p..."
 
 #: Maps/POSTGAME green/Research Station/Power room/EV004:1:15:text
 msgid "@niko Looks like a generator..."
-msgstr "@niko Parece un generador..."
+msgstr "@niko Sorgailu bat dirudi..."
 
 #: Maps/POSTGAME green/Research Station/Power room/EV004:1:20:text
 msgid "[PLEASE DO NOT STAND TOO CLOSE TO THE GENERATOR.]"
-msgstr "[NO PERMANEZCAN DEMASIADO CERCA DEL GENERADOR.]"
+msgstr "[MESEDEZ EZ EGON SOGAILUTIK HAIN GERTU.]"
 
 #: Maps/POSTGAME green/Research Station/Power room/EV004:1:21:text
 msgid "[IF YOU HAVE INQUIRIES, PLEASE ASK ME INSTEAD.]"
-msgstr "[SI TIENEN ALGUNA CONSULTA, PUEDEN PREGUNTARME.]"
+msgstr "[ARGIBIDEAK NAHI EZKERO, GALDETU NIRI MESEDEZ.]"
 
 #: Maps/POSTGAME green/Research Station/Power room/EV004:2:1:text
 msgid "@niko The battery's gone now..."
-msgstr "@niko Ya no está la batería..."
+msgstr "@niko Bateria ez dago jada..."
 
 #: Maps/POSTGAME green/Research Station/Power room/EV004:2:2:text
 msgid "@niko_speak We should remember to bring it back once we're done with it!"
-msgstr "@niko_speak ¡Deberíamos acordarnos de devolverla una vez que hayamos terminado con ella!"
+msgstr "@niko_speak Itzultzen gogoratu beharko genuke behin guzti honekin amaitu ondoren!"
 
 #: Maps/POSTGAME green/Research Station/Power room/fireflies:1:1:text Maps/Green/Ruins Out/fireflies:1:1:text Maps/Green/Research Station/Power room/fireflies:1:1:text Maps/Green/Village/House 1 - stew/fireflies:1:1:text
 msgid "@niko A couple of fireflies are buzzing about in this jar."
-msgstr "@niko En este tarro hay algunas luciérnagas revoloteando."
+msgstr "@niko Pote honek ipurtargi batzuk dauzka hegaldatzen."
 
 #: Maps/Red ground/ground 2/Factory Entrance/courtyard/EV009:1:2:text
 msgid "What am I gonna do!!!"
-msgstr "¡¿Qué voy a hacer?!"
+msgstr "Zer egingo dut?!"
 
 #: Maps/Red ground/ground 2/Factory Entrance/courtyard/EV009:1:5:text
 msgid "My robot!!!"
-msgstr "¡¡Mi robot!!"
+msgstr "Nire robota!!"
 
 #: Maps/Red ground/ground 2/Factory Entrance/courtyard/EV009:1:7:text
 msgid "I don't know! I left for a minute and..."
-msgstr "¡No sé! Me he ido un momento y..."
+msgstr "Ez dakit! Minutu batez joan naiz..."
 
 #: Maps/Red ground/ground 2/Factory Entrance/courtyard/EV010:1:1:text
 msgid "[P\\.\\.%LE\\.ASE \\.\\. D;O NOT \\.\\.\\.AP\\.PR##OACH]"
-msgstr "[PRO\\.\\.%HI\\.BIDO \\.\\. A;CER \\.\\.\\.CA\\.R##SE]"
+msgstr "[ME\\.\\.%SE\\.DEZ \\.\\. E;Z HUR \\.\\.\\.BIL\\.D##U]"
 
 #: Maps/Green/Ruins Out/Map Events:1:4:text
 msgid "@niko I think I have something I'd like to trade!\\>\\n\\@niko_speak You'll take wool, right?\\>\\n\\@niko What can this wool get me?"
-msgstr "@niko ¡Creo que tengo algo con lo que me gustaría comerciar!\\>\\n\\@niko_speak Aceptas lana, ¿verdad?\\>\\n\\@niko ¿Qué puedo conseguir con esta lana?"
+msgstr "@niko Salerosteko zerbait daukadala uste dut!\\>\\n\\@niko_speak Artilea hartuko zenuke, ezta?\\>\\n\\@niko Zer lor dezaket artile honekin?"
 
 #: Maps/Green/Ruins Out/Map Events:1:5:text
 msgid "@magpie_hm Wool, huh?"
-msgstr "@magpie_hm Lana, ¿eh?"
+msgstr "@magpie_hm Artilea, eh?"
 
 #: Maps/Green/Ruins Out/Map Events:1:6:text
 msgid "@magpie That'll get you.\\..\\..\\.\\.This fine vial of..."
