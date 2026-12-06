@@ -7928,7 +7928,8 @@ msgstr "@niko Salerosteko zerbait daukadala uste dut!\\>\\n\\@niko_speak Artilea
 msgid "@magpie_hm Wool, huh?"
 msgstr "@magpie_hm Artilea, eh?"
 
-#: Maps/Green/Ruins Out/Map Events:1:6:textmsgid "@magpie That'll get you.\\..\\..\\.\\.This fine vial of..."
+#: Maps/Green/Ruins Out/Map Events:1:6:textmsgid 
+msgid "@magpie That'll get you.\\..\\..\\.\\.This fine vial of..."
 msgstr "@magpie Eso te gustará.\\..\\..\\.\\. Este delicado frasco de..."
 
 #: Maps/Green/Ruins Out/Map Events:1:7:text
