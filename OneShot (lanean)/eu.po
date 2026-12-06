@@ -7928,8 +7928,7 @@ msgstr "@niko Salerosteko zerbait daukadala uste dut!\\>\\n\\@niko_speak Artilea
 msgid "@magpie_hm Wool, huh?"
 msgstr "@magpie_hm Artilea, eh?"
 
-#: Maps/Green/Ruins Out/Map Events:1:6:text
-msgid "@magpie That'll get you.\\..\\..\\.\\.This fine vial of..."
+#: Maps/Green/Ruins Out/Map Events:1:6:textmsgid "@magpie That'll get you.\\..\\..\\.\\.This fine vial of..."
 msgstr "@magpie Eso te gustará.\\..\\..\\.\\. Este delicado frasco de..."
 
 #: Maps/Green/Ruins Out/Map Events:1:7:text
@@ -7938,11 +7937,11 @@ msgstr "@magpie_smile ¡La verdad es que no sé muy bien lo que es!\\>\\n¿Algú
 
 #: Maps/Green/Ruins Out/Map Events:1:8:text
 msgid "@niko Hmm... How about it, \\p?"
-msgstr "@niko Mmm... ¿Qué opinas, \\p?"
+msgstr "@niko Mmm... Zer iruditzen zaizu, \\p?"
 
 #: Maps/Green/Ruins Out/Map Events:1:8:choice:0
 msgid "Take the offer!"
-msgstr "¡Acepta la oferta!"
+msgstr "Eskaintza onartu!"
 
 #: Maps/Green/Ruins Out/Map Events:1:8:choice:1
 msgid "Ehh..."
@@ -7950,7 +7949,7 @@ msgstr "Mmm..."
 
 #: Maps/Green/Ruins Out/Map Events:1:11:text
 msgid "@niko_speak I'll do it!"
-msgstr "@niko_speak ¡Acepto!"
+msgstr "@niko_speak Onartzen dut!"
 
 #: Maps/Green/Ruins Out/Map Events:1:15:text Maps/Green/Ruins Out/Map Events:1:32:text Maps/Green/Ruins Out/Map Events:1:140:text
 msgid "@magpie_smile Pleasure doing business!"
@@ -7958,15 +7957,15 @@ msgstr "@magpie_smile ¡Un placer hacer negocios!"
 
 #: Maps/Green/Ruins Out/Map Events:1:20:text
 msgid "@niko Wait, \\p... you want to...haggle?\\>\\n\\@niko_what ...really?"
-msgstr "@niko Un momento... \\p¿quieres... regatear?\\>\\n\\@niko_what ¿En serio?"
+msgstr "@niko Itxoin, \\p tratukan... ibili nahiago zenuke?\\>\\n\\@niko_what Benetan?"
 
 #: Maps/Green/Ruins Out/Map Events:1:21:text
 msgid "@niko_eyeclosed Alright then..."
-msgstr "@niko_eyeclosed Está bien..."
+msgstr "@niko_eyeclosed Ados..."
 
 #: Maps/Green/Ruins Out/Map Events:1:22:text
 msgid "@niko_speak \\p said they wanted a better offer!"
-msgstr "@niko_speak ¡\\p ha dicho que querían una oferta mejor!"
+msgstr "@niko_speak \\p -(e)k eskaintza hobeago bat nahi duela esan du!"
 
 #: Maps/Green/Ruins Out/Map Events:1:23:text
 msgid "@magpie_oh ...holy smokes!\\>\\n\\@magpie_smile Forgot I was doing a trade with god for a second there..."
@@ -7986,11 +7985,11 @@ msgstr "@magpie Muy bien.\\nVuelve cuando quieras."
 
 #: Maps/Green/Ruins Out/Map Events:1:45:text
 msgid "@niko_eyeclosed \\p, no..."
-msgstr "@niko_eyeclosed \\p, no..."
+msgstr "@niko_eyeclosed \\p, ez..."
 
 #: Maps/Green/Ruins Out/Map Events:1:50:text
 msgid "@magpie_oh Hey! I just gave that to you!"
-msgstr "@magpie_oh ¡Oye, acabo de regalártela!"
+msgstr "@magpie_oh Oye, acabo de regalártela!"
 
 #: Maps/Green/Ruins Out/Map Events:1:51:text
 msgid "@magpie_smile What, you wanna trade it back?"
@@ -7998,7 +7997,7 @@ msgstr "@magpie_smile Un momento, ¿quieres devolver eso?"
 
 #: Maps/Green/Ruins Out/Map Events:1:52:text Maps/POSTGAME green/burial grounds/burial grounds PLANE FIXED/EV188:1:23:text
 msgid "@niko_eyeclosed Not really..."
-msgstr "@niko_eyeclosed En realidad, no..."
+msgstr "@niko_eyeclosed Ez, egia esanda..."
 
 #: Maps/Green/Ruins Out/Map Events:1:53:text
 msgid "@magpie Good, cuz I wasn't gonna!"
@@ -8018,11 +8017,11 @@ msgstr "@magpie_smile ¡Las camisetas no están hechas precisamente para los que
 
 #: Maps/Green/Ruins Out/Map Events:1:66:text
 msgid "@niko Wait, trade this?"
-msgstr "@niko Un momento, ¿lo quieres intercambiar?"
+msgstr "@niko Itxaron, hau trukatu?"
 
 #: Maps/Green/Ruins Out/Map Events:1:67:text
 msgid "@niko_speak Don't you want to find out what it says first, \\p?"
-msgstr "@niko_speak ¿No quieres averiguar primero lo que pone, \\p?"
+msgstr "@niko_speak Ez al duzu nahi jakin zer jartzen duen lehenago, \\p?"
 
 #: Maps/Green/Ruins Out/Map Events:1:68:text
 msgid "@magpie What's that? A book?"
@@ -8038,7 +8037,7 @@ msgstr "@magpie_oh ¡No puedo aceptarlo!"
 
 #: Maps/Green/Ruins Out/Map Events:1:78:text
 msgid "@niko_eyeclosed I'm not trading that, \\p!"
-msgstr "@niko_eyeclosed ¡No voy a comerciar con eso, \\p!"
+msgstr "@niko_eyeclosed Ez naiz salerosketetan ibiliko honekin, \\p!"
 
 #: Maps/Green/Ruins Out/Map Events:1:79:text
 msgid "@magpie You're not trading what?"
@@ -8078,23 +8077,23 @@ msgstr "@magpie_smile Ya sabes, por aquello de ser el mesías y tal."
 
 #: Maps/Green/Ruins Out/Map Events:1:89:text
 msgid "@niko Um... okay."
-msgstr "@niko Mmm... Vale."
+msgstr "@niko Mmm... ados."
 
 #: Maps/Green/Ruins Out/Map Events:1:96:text
 msgid "@niko The seed left behind by the plant lady?"
-msgstr "@niko ¿Y la semilla que se dejó olvidada la mujer planta?"
+msgstr "@niko Landare-neskak utzitako hazia?"
 
 #: Maps/Green/Ruins Out/Map Events:1:97:text
 msgid "@niko_huh Oh, but what if...\\. it's like...\\. her baby..."
-msgstr "@niko_huh Oh, pero ¿y si...\\. fuera algo así como...\\. su bebé...?"
+msgstr "@niko_huh Oh, baina...\\. eta bere, ez dakit...\\. haurra balitz...?"
 
 #: Maps/Green/Ruins Out/Map Events:1:98:text
 msgid "@niko_speak I can't give away someone's baby like that!"
-msgstr "@niko_speak ¡No puedo regalar el bebé de alguien de esa manera!"
+msgstr "@niko_speak Ezin dut inoren haurra horrela oparitu!"
 
 #: Maps/Green/Ruins Out/Map Events:1:99:text
 msgid "@niko_wtf2 Especially not to a bird..."
-msgstr "@niko_wtf2 No precisamente a un pájaro..."
+msgstr "@niko_wtf2 Bereziki, ez txori bati..."
 
 #: Maps/Green/Ruins Out/Map Events:1:100:text
 msgid "@magpie_oh ...hey!"
@@ -8102,7 +8101,7 @@ msgstr "@magpie_oh ... ¡Oye!"
 
 #: Maps/Green/Ruins Out/Map Events:1:105:text
 msgid "@niko_eyeclosed I don't think it's right to trade this away, \\p ..."
-msgstr "@niko_eyeclosed No creo que sea correcto comerciar con esto, \\p..."
+msgstr "@niko_eyeclosed Ez dut uste zuzena denik horrekin salerosketan aritzea, \\p..."
 
 #: Maps/Green/Ruins Out/Map Events:1:106:text
 msgid "@magpie_oh Oh hey! You have one of those coin things!"
@@ -8126,7 +8125,7 @@ msgstr "@magpie_hm No sé cómo se llama, pero tienes que darle cuerda..."
 
 #: Maps/Green/Ruins Out/Map Events:1:113:text
 msgid "@niko_speak Music box?"
-msgstr "@niko_speak ¿Una caja de música?"
+msgstr "@niko_speak Musika-kutxa bat?"
 
 #: Maps/Green/Ruins Out/Map Events:1:114:text
 msgid "@magpie_smile That's it!"
@@ -8142,11 +8141,11 @@ msgstr "@magpie_smile ¡Quiero seguir comerciando con él!"
 
 #: Maps/Green/Ruins Out/Map Events:1:121:text
 msgid "@niko How about this...glass tube full of water I got from a robot?"
-msgstr "@niko ¿Qué te parece este... tubo de cristal lleno de agua que me dio de un robot?"
+msgstr "@niko Zer iruditzen zaizu... robot batek eman zidan urez betetako beirazko tutu hau?"
 
 #: Maps/Green/Ruins Out/Map Events:1:122:text
 msgid "@niko Do you like glass?"
-msgstr "@niko ¿Te gusta el cristal?"
+msgstr "@niko Beria gustatzen al zaizu?"
 
 #: Maps/Green/Ruins Out/Map Events:1:123:text
 msgid "@magpie_smile Do I!"
@@ -8154,7 +8153,7 @@ msgstr "@magpie_smile ¿Que si me gusta?"
 
 #: Maps/Green/Ruins Out/Map Events:1:124:text
 msgid "@niko ...do you?"
-msgstr "@niko ¿... Y a ti?"
+msgstr "@niko ... bai?"
 
 #: Maps/Green/Ruins Out/Map Events:1:125:text
 msgid "@magpie I LOVE glass!"
@@ -8178,15 +8177,15 @@ msgstr "@magpie Por eso monté un puesto comercial en primer lugar."
 
 #: Maps/Green/Ruins Out/Map Events:1:130:text
 msgid "@niko_eyeclosed So I guess that's a no-go..."
-msgstr "@niko_eyeclosed Entonces supongo que no te interesa..."
+msgstr "@niko_eyeclosed Beraz interesatzen ez zaizula esan nahi du..."
 
 #: Maps/Green/Ruins Out/Map Events:1:135:text
 msgid "@niko_eyeclosed \\p... wasn't the whole point of trading was so that we could make a pen?"
-msgstr "@niko_eyeclosed \\p... ¿el objetivo de comerciar no era conseguir una pluma para escribir?"
+msgstr "@niko_eyeclosed \\p... ez zen salerosketaren helburua idazteko luma bat lortzea?"
 
 #: Maps/Green/Ruins Out/Map Events:1:136:text
 msgid "@niko Let's not trade this away..."
-msgstr "@niko No comerciemos con esto..."
+msgstr "@niko Ez dezagun hau erabili trukaketa egiteko..."
 
 #: Maps/Green/Ruins Out/Map Events:1:143:text
 msgid "@magpie Heya!\\>\\nYou here to trade?"
@@ -8194,7 +8193,7 @@ msgstr "@magpie ¡Hola!\\>\\n¿Has venido a comerciar?"
 
 #: Maps/Green/Ruins Out/Map Events:1:144:text
 msgid "@niko Trade?"
-msgstr "@niko ¿Comerciar?"
+msgstr "@niko Salerosi?"
 
 #: Maps/Green/Ruins Out/Map Events:1:145:text
 msgid "@magpie_smile Yeah!\\>\\n\\@magpie Is there anything you want to get rid of?"
@@ -8206,11 +8205,11 @@ msgstr "@magpie ¡Hazme una oferta y te daré algo a cambio!"
 
 #: Maps/Green/Ruins Out/Map Events:1:147:text
 msgid "@niko Hm...\\>\\n\\@niko_speak Do we have something like that, \\p?"
-msgstr "@niko Mmm...\\>\\n\\@niko_speak ¿Tenemos algo así, \\p?"
+msgstr "@niko Mmm...\\>\\n\\@niko_speak Ba al dugu horrelakorik, \\p?"
 
 #: Maps/Green/Ruins Out/Map Events:2:3:text
 msgid "@niko It's a wagon stuffed with stuff!"
-msgstr "@niko ¡Es un carro lleno de cosas!"
+msgstr "@niko Gauzaz beteriko gurdi bat da!"
 
 #: Maps/Green/Ruins Out/Map Events:2:4:text
 msgid "@magpie_smile It sure is!"
@@ -8218,15 +8217,15 @@ msgstr "@magpie_smile ¡Así es!"
 
 #: Maps/Green/Ruins Out/Map Events:3:4:text
 msgid "@niko Shiny things are spread out on the rug."
-msgstr "@niko Hay cosas brillantes en la alfombra."
+msgstr "@niko Disdiratsuak dire gauzak daude alfonbran."
 
 #: Maps/Green/Ruins Out/Map Events:3:6:text
 msgid "@niko They glimmer in the sunlight."
-msgstr "@niko Relucen con la luz del sol."
+msgstr "@niko Eguzkiarekin argi egiten dute."
 
 #: Maps/Green/Ruins Out/Map Events:3:9:text
 msgid "@niko They glimmer in the light of the lamp."
-msgstr "@niko Relucen con la luz de la lámpara."
+msgstr "@niko Lanpararen argiarekin argi egiten dute."
 
 #: Maps/Green/Ruins Out/Map Events:3:14:text Maps/Green/Ruins In/Birdhall/Courtyard/passage/alula npc:2:20:text
 msgid "@niko_speak Whoa!"
@@ -8234,27 +8233,27 @@ msgstr "@niko_speak Kontxo!"
 
 #: Maps/Green/Ruins Out/Map Events:3:15:text
 msgid "@niko_speak That's a lotta shiny things!"
-msgstr "@niko_speak ¡Cuántas cosas brillantes!"
+msgstr "@niko_speak Zenbat gauza disdiratsu!"
 
 #: Maps/Green/Ruins Out/Map Events:3:16:text
 msgid "@niko Glass shards, glass marbles..."
-msgstr "@niko Trocitos de cristal, canicas..."
+msgstr "@niko Beira puxkak, puxtarriak..."
 
 #: Maps/Green/Ruins Out/Map Events:3:17:text
 msgid "@niko ...empty glass bottles, mostly-empty glass bottles, glass bottles filled with different things..."
-msgstr "@niko ... botellas vacías de cristal, botellas casi vacías de cristal, botellas de cristal llenas de otras cosas..."
+msgstr "@niko ... beirazko botilak hustsak, beirazko botila ia hutsak, gauza desberdinez betetako beirazko botilak..."
 
 #: Maps/Green/Ruins Out/Map Events:3:18:text
 msgid "@niko ...bits of string, colored wool, plain wool, fabric scraps..."
-msgstr "@niko ... trozos de cuerda, lana de colores, lana lisa, retales..."
+msgstr "@niko ... soka zatiak, kolorezko artileak, artile laua, ohialkiak..."
 
 #: Maps/Green/Ruins Out/Map Events:3:19:text
 msgid "@niko ...a rusty bucket, scrap metal, shells, some rocks..."
-msgstr "@niko ... un cubo oxidado, chatarra, conchas, algunas rocas..."
+msgstr "@niko ... herdoildutako ontzia, txatarra, maskorrak, harri batzuk..."
 
 #: Maps/Green/Ruins Out/Map Events:3:20:text
 msgid "@niko_speak What's all this for, by the way?"
-msgstr "@niko_speak Por cierto, ¿para qué sirve todo esto?"
+msgstr "@niko_speak Zertarako da guzti hau?"
 
 #: Maps/Green/Ruins Out/Map Events:3:21:text
 msgid "@magpie I just think they're neat!"
@@ -8262,127 +8261,127 @@ msgstr "@magpie ¡Simplemente me parecen objetos sensacionales!"
 
 #: Maps/Green/Ruins Out/ruins entrance left:1:1:text Maps/Green/Ruins Out/ruins entrance right:1:1:text Maps/Green/Gate/ruins entrance top left:1:1:text Maps/SQUARES BE GONE/Gate/ruins entrance top left:1:1:text
 msgid "@niko_eyeclosed The doorway is full of vines, \\p..."
-msgstr "@niko_eyeclosed La entrada está repleta de enredaderas, \\p..."
+msgstr "@niko_eyeclosed Sarrera igokariz beteta dago, \\p..."
 
 #: Maps/Green/Ruins Out/EV180:1:3:text
 msgid "The flood can take away our farmlands..."
-msgstr "La inundación podrá arrasar nuestras tierras de cultivo..."
+msgstr "Uholdeak gure laborantza-lurrak suntsitu dezake ..."
 
 #: Maps/Green/Ruins Out/EV180:1:4:text
 msgid "...but it can't take away our fish!"
-msgstr "... ¡pero no se llevará a nuestros peces!"
+msgstr "... baina ez ditu gure arrainak eramango!"
 
 #: Maps/Green/Ruins Out/EV182:1:1:text
 msgid "@niko These look like herrings."
-msgstr "@niko Parecen arenques."
+msgstr "@niko Sardinzarrak dirudite."
 
 #: Maps/Green/Ruins Out/EV182:1:2:text
 msgid "@niko_speak Or... anchovies?"
-msgstr "@niko_speak ¿O son anchoas?"
+msgstr "@niko_speak Edo... antxoak?"
 
 #: Maps/Green/Ruins Out/EV182:1:3:text
 msgid "@niko Maybe sardines..."
-msgstr "@niko Tal vez sardinas..."
+msgstr "@niko Agian sardinak..."
 
 #: Maps/Green/Ruins Out/EV182:1:4:text
 msgid "@niko_eyeclosed I honestly have no clue!"
-msgstr "@niko_eyeclosed ¡Sinceramente no tengo ni idea!"
+msgstr "@niko_eyeclosed Ideiarik ez egia esanda!"
 
 #: Maps/Green/Ruins Out/EV193:1:6:text
 msgid "@alula_oh Oh!"
-msgstr "@alula_oh ¡Mira!"
+msgstr "@alula_oh Begira!"
 
 #: Maps/Green/Ruins Out/EV193:1:7:text
 msgid "@alula_oh This is the shrine where the old prophet used to live..."
-msgstr "@alula_oh Este es el santuario en el que vivía la antigua profeta."
+msgstr "@alula_oh Hemengo Azken profeta bizi zen santutegia da hau."
 
 #: Maps/Green/Ruins Out/EV193:1:8:text Maps/Red ground/ground 1/Library entrance/Lobby/Map Events:4:11:text Maps/Red ground/ground 1/Library entrance/Lobby/EV052:1:8:text Maps/Red ground/ground 1/Library entrance/Lobby/EV054:1:8:text Maps/Red ground/ground 2/Factory Entrance/2nd room/Kip/kip:1:122:text Maps/Red ground/ground 1/Library entrance/stairwell/GeorgeRoom/npc_george:1:17:text Maps/Red ground/ground 1/Library entrance/stairwell/GeorgeRoom/npc_george:2:16:text Maps/Red ground/ground 1/Library entrance/stairwell/GeorgeRoom/npc_george:3:18:text Maps/Red ground/ground 1/Library entrance/stairwell/GeorgeRoom/npc_george:4:18:text Maps/Red ground/ground 1/Library entrance/stairwell/GeorgeRoom/npc_george:5:15:text Maps/Red ground/ground 1/Library entrance/stairwell/GeorgeRoom/npc_george:6:19:text Maps/Red sky/Elevator deck/Elevator inside/elevator chat:1:47:text Maps/Green/Ruins In/Birdhall/Birdhouse/alula npc:2:43:text
 msgid "@niko_speak Oh?"
-msgstr "@niko_speak Ah, ¿sí?"
+msgstr "@niko_speak Oh?"
 
 #: Maps/Green/Ruins Out/EV193:1:9:text
 msgid "@alula_pout I don't remember the last time I was here..."
-msgstr "@alula_pout No recuerdo la última vez que estuve aquí..."
+msgstr "@alula_pout Ez dut gogoratzen hemen egon nintzen azken aldia..."
 
 #: Maps/Green/Ruins Out/EV193:1:10:text
 msgid "@alula_speak Back when she was still alive, I think?"
-msgstr "@alula_speak Creo que ella aún vivía."
+msgstr "@alula_speak Oraindik bizirik zegoela, uste dut."
 
 #: Maps/Blue/Dormitories/EV012:1:1:text
 msgid "[HELLO, ORGANIC PERSON WHO IS ALIVE.]"
-msgstr "[HOLA, PERSONA ORGÁNICA QUE ESTÁ VIVA.]"
+msgstr "[KAIXO, BIZIRIK DAGOEN PERTSONA ORGANIKOA.]"
 
 #: Maps/Blue/Dormitories/EV012:1:2:text
 msgid "[THE INFIRMARY IS UP AHEAD.]"
-msgstr "[LA ENFERMERÍA ESTÁ ARRIBA.]"
+msgstr "[ERIZAINDEGIA GOIAN DAGO.]"
 
 #: Maps/Blue/Dormitories/EV027:1:4:text
 msgid "@blue_gatekeeper [Oh, Hello.]"
-msgstr "@blue_gatekeeper [Ah, hola.]"
+msgstr "@blue_gatekeeper [Oh, Kaixo.]"
 
 #: Maps/Blue/Dormitories/EV027:1:5:text
 msgid "@blue_gatekeeper [What Are You Doing Here?]"
-msgstr "@blue_gatekeeper [¿Qué estás haciendo aquí?]"
+msgstr "@blue_gatekeeper [Zertan Ari Zara Hemen?]"
 
 #: Maps/Blue/Dormitories/EV027:1:6:text Maps/Blue/Outpost/prophet:4:257:text Maps/Blue/Outpost/prophet:4:271:text Maps/Blue/Outpost/prophet:4:281:text Maps/Blue/Outpost/prophet:4:294:text Maps/Red ground/ground 1/Library entrance/stairwell/GeorgeRoom/npc_george:3:69:text
 msgid "@niko Hm?"
-msgstr "@niko ¿Mmmh?"
+msgstr "@niko Mmm?"
 
 #: Maps/Blue/Dormitories/EV027:1:7:text
 msgid "@blue_gatekeeper [A Living Person Such As Yourself Should Have Evacuated This Place Long Ago.]"
-msgstr "@blue_gatekeeper [Una persona viva como tú debería haber salido de este lugar hace mucho tiempo.]"
+msgstr "@blue_gatekeeper [Zu Bezalako Pertsona Bizi Bat Orain Dela Asko Hemendik Atera Behar Izan Zuela.]"
 
 #: Maps/Blue/Dormitories/EV027:1:8:text
 msgid "@niko_speak Oh, but I just got here! \\>\\n\\@niko To this world, I mean!"
-msgstr "@niko_speak ¡Ah, pero si acabo de llegar! \\>\\n\\@niko ¡A este mundo, quiero decir!"
+msgstr "@niko_speak Oh, baina orain dela gutxi heldu naizela! \\>\\n\\@niko Mundu honetara, esan nahi dut!"
 
 #: Maps/Blue/Dormitories/EV027:1:9:text
 msgid "@niko_speak See? \\.\\. I have the sun!"
-msgstr "@niko_speak ¿Lo ves? \\.\\. ¡Tengo el sol!"
+msgstr "@niko_speak Ikusten? \\.\\. Eguzkia daukat!"
 
 #: Maps/Blue/Dormitories/EV027:1:10:text
 msgid "@blue_gatekeeper [Oh, The Messiah.]"
-msgstr "@blue_gatekeeper [Oh, el mesías.]"
+msgstr "@blue_gatekeeper [Oh, Mesia.]"
 
 #: Maps/Blue/Dormitories/EV027:1:11:text
 msgid "@blue_gatekeeper [I...\\. Do Not Know What To Say.]"
-msgstr "@blue_gatekeeper [Yo... \\. no sé qué decir.]"
+msgstr "@blue_gatekeeper [Ez... \\. Ez Dakit Zer Esan.]"
 
 #: Maps/Blue/Dormitories/EV027:1:12:text
 msgid "@blue_gatekeeper [Greeting You Was Not Part Of My Programming.]"
-msgstr "@blue_gatekeeper [Saludarte no formaba parte de mi programación.]"
+msgstr "@blue_gatekeeper [Zu Agurtzea Ez Zegoen Nire Programazioaren Barruan.]"
 
 #: Maps/Blue/Dormitories/EV027:1:13:text
 msgid "@blue_gatekeeper [Have You\\.\\. Spoken To Prophetbot?]"
-msgstr "@blue_gatekeeper [¿Has\\.\\. hablado con Profetabot?]"
+msgstr "@blue_gatekeeper [Profetabotarekin\\.\\. Hitz Egin Al Duzu?]"
 
 #: Maps/Blue/Dormitories/EV027:1:14:text
 msgid "@niko_speak I think so, yeah!"
-msgstr "@niko_speak ¡Eso creo, sí!"
+msgstr "@niko_speak Halaxe uste dut, bai!"
 
 #: Maps/Blue/Dormitories/EV027:1:15:text
 msgid "@blue_gatekeeper [Prophetbot Was Built With The Sole Purpose Of Greeting You.]"
-msgstr "@blue_gatekeeper [Profetabot fue creado con el único propósito de saludarte.]"
+msgstr "@blue_gatekeeper [Profetabot Soilik Zu Agurtzeko Helburuarekin Sortu Zen.]"
 
 #: Maps/Blue/Dormitories/EV027:1:17:text
 msgid "@blue_gatekeeper [Yes. He Cannot Speak With Anyone Else.] \\>\\n[At Least, Not With Ease.]"
-msgstr "@blue_gatekeeper [Sí. No puede hablar con nadie más.] \\>\\n[Al menos, no fácilmente.]"
+msgstr "@blue_gatekeeper [Bai. Ezin Du Beste Inorekin Hitz Egin.] \\>\\n[Ez Zailtasunekin, Gutxienez.]"
 
 #: Maps/Blue/Dormitories/EV027:1:18:text
 msgid "@niko Oh...\\n\\>\\@niko_eyeclosed that's...\\.\\.kind of sad..."
-msgstr "@niko Oh...\\n\\>\\@niko_eyeclosed Pues...\\.\\. eso es un poco triste..."
+msgstr "@niko Oh...\\n\\>\\@niko_eyeclosed hori...\\.\\. nahiko tristea dirudi..."
 
 #: Maps/Blue/Dormitories/EV027:1:19:text
 msgid "@niko_speak What are you built for, then?"
-msgstr "@niko_speak Entonces, ¿para qué fuiste construido tú?"
+msgstr "@niko_speak Zertarako sortu zinduten zu orduan?"
 
 #: Maps/Blue/Dormitories/EV027:1:20:text
 msgid "@blue_gatekeeper [My Purpose Is To Guard This Settlement.]"
-msgstr "@blue_gatekeeper [Mi propósito es el de proteger este asentamiento.]"
+msgstr "@blue_gatekeeper [Nire Helburua Babesleku Hau Babestea Da.]"
 
 #: Maps/Blue/Dormitories/EV027:1:21:text
 msgid "@blue_gatekeeper [Even Though The Residents Have Long Gone, I Must Remain.]"
-msgstr "@blue_gatekeeper [Aunque los lugareños se hayan ido hace mucho, yo debo seguir aquí.]"
+msgstr "@blue_gatekeeper [Bertako Pertsonak Orain Dela Asko Joan Diren Arren, Hemen Jarraitu Behar Dut.]"
 
 #: Maps/Blue/Dormitories/EV027:1:22:text Maps/Red ground/ground 1/Library entrance/stairwell/GeorgeRoom/Map Events:7:84:text Maps/Red ground/ground 1/Library entrance/stairwell/GeorgeRoom/Map Events:7:99:text Maps/Red ground/ground 1/Library entrance/stairwell/GeorgeRoom/Map Events:7:120:text Maps/Red sky/Apartments/Hall1/Room3 - bot friend/EV004:1:11:text Maps/POSTGAME green/Research Station/EV002:1:4:text
 msgid "@niko Ah..."
@@ -8390,23 +8389,23 @@ msgstr "@niko Ah..."
 
 #: Maps/Blue/Dormitories/EV027:1:23:text
 msgid "@niko_speak Why, though?"
-msgstr "@niko_speak ¿Y eso por qué?"
+msgstr "@niko_speak Eta zergaik?"
 
 #: Maps/Blue/Dormitories/EV027:1:24:text
 msgid "@blue_gatekeeper [I Have Not Been Tamed.]"
-msgstr "@blue_gatekeeper [No he sido domado.]"
+msgstr "@blue_gatekeeper [Ez Naiz Askatua Izan.]"
 
 #: Maps/Blue/Dormitories/EV027:1:25:text Maps/Blue/Cliffs/Lookout point/Cabin/npc_silver:4:28:text
 msgid "@niko_speak Tamed?"
-msgstr "@niko_speak ¿Domado?"
+msgstr "@niko_speak Askatua?"
 
 #: Maps/Blue/Dormitories/EV027:1:26:text
 msgid "@blue_gatekeeper [It Was Not Worth The Effort.]"
-msgstr "@blue_gatekeeper [No merecía la pena el esfuerzo.]"
+msgstr "@blue_gatekeeper [Ez Zuen Esfortsua Merezi.]"
 
 #: Maps/Blue/Dormitories/EV027:2:4:text
 msgid "@blue_gatekeeper [Stay Safe.]"
-msgstr "@blue_gatekeeper [Cuídate.]"
+msgstr "@blue_gatekeeper [Kontuz Ibili.]"
 
 #: Maps/Blue/Dormitories/EV027:2:7:text
 msgid "@blue_gatekeeper [By The Way, Some Robots May Start Following You Around This Settlement As Well.]"
@@ -25886,7 +25885,7 @@ msgid "@rowbot [IT'S OKAY.]"
 msgstr "@rowbot [NO PASA NADA.]"
 
 #: Maps/Green/Dock/intro to the glen:1:14:text
-msgid "@rowbot [I HAVE NOT BEEN TAMED.]"
+msgid "@rowbot [I HAVE NOT BEEN .]"
 msgstr "@rowbot [NO ME HAN DOMADO.]"
 
 #: Maps/Green/Dock/EV219:1:3:text Maps/POSTGAME green/Dock/EV219:1:3:text
